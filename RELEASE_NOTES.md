@@ -1,5 +1,5 @@
-﻿# URVM v0.1.0
+﻿# URVM v0.1.1
 
 - Production-signed release APK
-- Public update manifest: update.json
-- In-app updates: no USB/ADB required
+- Fix: Wi-Fi/router discovery when VPN is active
+- Router identification parser (read-only)
