@@ -1,0 +1,10 @@
+﻿{
+    "size":  20723121,
+    "fileName":  "URVM-v0.1.0-release.apk",
+    "versionCode":  1,
+    "apkUrl":  "https://github.com/lahiruyasas1234-cyber/urvm-updates/releases/download/v0.1.0/URVM-v0.1.0-release.apk",
+    "notes":  "v0.1.0: initial production-signed release (VPN scaffold/WireGuard adapter, router discovery/read-only checks, in-app updater).",
+    "versionName":  "0.1.0",
+    "packageId":  "com.urvm.app",
+    "sha256":  "64e2c26a74909bcbde0228404c8d33b88c57bf934a9264056e742665f6e10dfe"
+}
